@@ -1,4 +1,4 @@
-# Holy ✝ · Curso de Fé, Teologia e História
+# Holy ✝ · Curso de Fé, Teologia e História 🙏🏻
 
 App web (PWA) de estudo e oração católica, construído a partir do livro-guia **“Curso de Fé, Teologia e História”**.
 Funciona no celular e no computador, pode ser instalado na tela inicial e roda offline.
